@@ -42,6 +42,4 @@ brew install raylib
 clang++ pong.cpp -o pong -std=c++17 -O2 $(pkg-config --cflags --libs raylib)
 ```
 
-## Optional font
 
-Put a `.ttf` file named `font.ttf` next to the executable to use it as the game's typeface.
